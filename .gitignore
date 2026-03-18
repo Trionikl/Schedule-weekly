@@ -1,0 +1,11 @@
+# Логи
+*.log
+logs/
+
+# Файлы IDE
+.vscode/
+
+# Конфигурационные файлы с чувствительными данными
+.local/
+bitrix/.settings.php
+bitrix/php_interface/dbconn.php
